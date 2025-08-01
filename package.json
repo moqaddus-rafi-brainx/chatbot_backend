@@ -1,0 +1,39 @@
+{
+  "name": "chatbot-task",
+  "version": "1.0.0",
+  "description": "A Node.js chatbot project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "chatbot",
+    "nodejs",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@chroma-core/default-embed": "^0.1.8",
+    "@langchain/community": "^0.3.49",
+    "axios": "^1.11.0",
+    "chromadb": "^3.0.10",
+    "compute-cosine-similarity": "^1.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "fs": "^0.0.1-security",
+    "langchain": "^0.3.30",
+    "mammoth": "^1.9.1",
+    "multer": "^2.0.2",
+    "openai": "^4.62.1",
+    "pdf-parse": "^1.1.1",
+    "textract": "^2.5.0",
+    "word-extractor": "^1.0.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
